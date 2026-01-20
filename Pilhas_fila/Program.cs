@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Linq;
+using System.Collections.Generic;
 
 namespace Pilhas_fila
 {
@@ -30,8 +31,8 @@ namespace Pilhas_fila
             }
             */
 
-            ListaInventario();
-            ListaHighScore();
+            //Program.StackInverter();
+            Program.StackParenteses();
         }
 
 
@@ -100,10 +101,55 @@ namespace Pilhas_fila
             }
         }
            
+        public static void StackInverter()
+        {
+            Stack<char> letras = new Stack<char>();
+            letras.Push('j');
+            letras.Push('o');
+            letras.Push('g');
+            letras.Push('o');
+            letras.Push('s');
 
+            letras.Reverse();
+
+            foreach(char l in letras)
+            {
+                Console.Write(l);
+            }
+
+        }
+
+        public static void StackParenteses()
+        {
+            Stack<char> parenteses = new Stack<char>();
            
+            parenteses.Push(')');
+            parenteses.Push(')');
+            parenteses.Push(')');
+            parenteses.Push(')');
+            parenteses.Push('(');
+            parenteses.Push('(');
+            parenteses.Push('(');
+            parenteses.Push('(');
 
-            
+            parenteses.Pop();
+            parenteses.Pop();
+            parenteses.Pop();
+            parenteses.Pop();
+            parenteses.Pop();
+            parenteses.Pop();
+            parenteses.Pop();
+            parenteses.Pop();
+
+            foreach (char p in parenteses)
+            {
+                Console.Write(p);
+            }
+
+        }
+
+
+
 
     }
 }
